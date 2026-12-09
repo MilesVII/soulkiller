@@ -1,0 +1,22 @@
+{
+  "name": "soulkiller",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node build.mjs --watch",
+    "build": "node build.mjs",
+    "typecheck": "tsc --noEmit",
+    "start": "web-ext run --source-dir dist"
+  },
+  "devDependencies": {
+    "@types/webextension-polyfill": "^0.12.6",
+    "esbuild": "^0.28.2",
+    "typescript": "^7.0.2",
+    "web-ext": "^10.9.0",
+    "webextension-polyfill": "^0.12.0"
+  },
+  "dependencies": {
+    "rampike": "^0.0.14"
+  }
+}
